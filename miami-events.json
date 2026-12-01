@@ -9255,6 +9255,34 @@
   },
   {
     "date": "2026-12-01",
+    "time": "10:15 AM",
+    "name": "Dance Fusion for Seniors (UN) &#8211; Tue",
+    "venue": "UNIDAD &#8211; 7251 Collins Avenue",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/dance-fusion-for-seniors-un-tue-2/2026-12-01/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-01",
+    "time": "1:30 PM",
+    "name": "Bingo for Seniors (UN)",
+    "venue": "UNIDAD &#8211; 7251 Collins Avenue",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/bingo-for-seniors-un-2/2026-12-01/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": false
+  },
+  {
+    "date": "2026-12-01",
     "time": "7:30 PM",
     "name": "Atlanta Hawks vs Miami HEAT",
     "venue": "Kaseya Center",
@@ -9263,6 +9291,34 @@
     "cost": "Check source",
     "url": "https://www.ticketmaster.com/event/0D00650C8E983B49?CAMEFROM=CFC_HEAT_KCCOM&promo_id=kcdotcom&promo_name=on-sale&promo_creative=button&promo_position=event_details",
     "source": "Kaseya Center",
+    "age": "",
+    "featured": false,
+    "new": false
+  },
+  {
+    "date": "2026-12-01",
+    "time": "8:00 AM",
+    "name": "Outdoor Yoga for Seniors (UN)",
+    "venue": "UNIDAD &#8211; 7251 Collins Avenue",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/outdoor-yoga-for-seniors-2/2026-12-01/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-01",
+    "time": "9:15 AM",
+    "name": "Chair Yoga for Seniors (UN)",
+    "venue": "UNIDAD &#8211; 7251 Collins Avenue",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/chair-yoga-for-seniors-2/2026-12-01/",
+    "source": "Miami Beach Events",
     "age": "",
     "featured": false,
     "new": true
@@ -9349,7 +9405,7 @@
     "source": "Kaseya Center",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-03",
@@ -9433,7 +9489,7 @@
     "source": "Kaseya Center",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-04",
@@ -9618,6 +9674,20 @@
     "new": false
   },
   {
+    "date": "2026-12-10",
+    "time": "7:30 PM",
+    "name": "Cleveland Cavaliers vs Miami HEAT",
+    "venue": "Kaseya Center",
+    "city": "Miami",
+    "category": "Event",
+    "cost": "Check source",
+    "url": "https://www.ticketmaster.com/event/0D00650C8EA73B5F?CAMEFROM=CFC_HEAT_KCCOM&promo_id=kcdotcom&promo_name=on-sale&promo_creative=button&promo_position=event_details",
+    "source": "Kaseya Center",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
     "date": "2026-12-12",
     "time": "8:30 PM",
     "name": "New York Knicks vs Miami HEAT",
@@ -9629,7 +9699,7 @@
     "source": "Kaseya Center",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-13",
@@ -9643,7 +9713,7 @@
     "source": "Kaseya Center",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-16",
@@ -9657,7 +9727,7 @@
     "source": "Kaseya Center",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-31",
