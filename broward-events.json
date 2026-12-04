@@ -3128,7 +3128,7 @@
     "venue": "Hard Rock DAER",
     "city": "Davie",
     "category": "Nightlife / Party",
-    "cost": "USD 75",
+    "cost": "USD 80",
     "url": "https://tixr.com/e/213223",
     "source": "Hard Rock Nightlife / DAER",
     "age": "",
@@ -3164,6 +3164,20 @@
     "new": false
   },
   {
+    "date": "2026-12-04",
+    "time": "12:00 AM",
+    "name": "Pusha T | DAER Nightclub",
+    "venue": "Hard Rock DAER",
+    "city": "Davie",
+    "category": "Nightlife / Party",
+    "cost": "Check source",
+    "url": "https://tixr.com/e/207833",
+    "source": "Hard Rock Nightlife / DAER",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
     "date": "2026-12-05",
     "time": "12:00 AM",
     "name": "Landis | DAER Dayclub",
@@ -3175,7 +3189,7 @@
     "source": "Hard Rock Nightlife / DAER",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-05",
@@ -3203,7 +3217,7 @@
     "source": "Hard Rock Nightlife / DAER",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-05",

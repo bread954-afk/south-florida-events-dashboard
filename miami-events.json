@@ -9615,7 +9615,7 @@
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-04",
@@ -9689,6 +9689,20 @@
   },
   {
     "date": "2026-12-05",
+    "time": "5:00 PM",
+    "name": "Normandy Isle Boat Parade Watch Party",
+    "venue": "Normandy Isles &#8211; North side of the island",
+    "city": "Miami Beach",
+    "category": "Nightlife / Party",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/normandy-isle-boat-parade-watch-party/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-05",
     "time": "7:00 PM",
     "name": "[POSTPONED] Flowers While I&#8217;m Here",
     "venue": "Miami Beach Bandshell",
@@ -9717,6 +9731,20 @@
   },
   {
     "date": "2026-12-06",
+    "time": "10:00 AM",
+    "name": "Basel Brunch with Joseph&#8217;s Machines",
+    "venue": "Jewish Museum of Florida",
+    "city": "Miami Beach",
+    "category": "Art / Museum",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/basel-brunch-with-josephs-machines/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-06",
     "time": "12:00 PM",
     "name": "Smorgasburg",
     "venue": "Miami Beach Bandshell",
@@ -9728,6 +9756,34 @@
     "age": "",
     "featured": false,
     "new": false
+  },
+  {
+    "date": "2026-12-06",
+    "time": "5:00 PM",
+    "name": "Holiday of Miracles Boat Parade &#038; Toy Drive",
+    "venue": "Normandy Shores Park",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/holiday-of-miracles-boat-parade-toy-drive/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-06",
+    "time": "9:00 AM",
+    "name": "Lincoln Road Farmer&#8217;s Market",
+    "venue": "Lenox Avenue &#038; Lincoln Road",
+    "city": "Miami Beach",
+    "category": "Market",
+    "cost": "USD 0",
+    "url": "https://events.miamibeachfl.gov/event/lincoln-road-farmers-market/2026-12-06/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
   },
   {
     "date": "2026-12-06",
