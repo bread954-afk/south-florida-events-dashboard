@@ -9774,6 +9774,20 @@
   {
     "date": "2026-12-06",
     "time": "6:00 PM",
+    "name": "Cuerda &#038; Clave at The Betsy Piano Bar",
+    "venue": "betsey hotel",
+    "city": "Miami Beach",
+    "category": "Art / Museum",
+    "cost": "USD 0",
+    "url": "https://events.miamibeachfl.gov/event/cuerda-clave-at-the-betsy-piano-bar/2026-12-06/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-06",
+    "time": "6:00 PM",
     "name": "The Ocean Drive Promenade Music Series",
     "venue": "Lummus Park &#8211; 14 Street &#038; Ocean Drive",
     "city": "Miami Beach",
@@ -9783,7 +9797,7 @@
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-06",
@@ -9882,6 +9896,20 @@
     "age": "18+",
     "featured": false,
     "new": false
+  },
+  {
+    "date": "2026-12-07",
+    "time": "9:00 AM",
+    "name": "Tai Chi for Seniors (UN)",
+    "venue": "UNIDAD &#8211; 7251 Collins Avenue",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/tai-chi-for-seniors-2-2-2/2026-12-07/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
   },
   {
     "date": "2026-12-10",
