@@ -3292,6 +3292,20 @@
   {
     "date": "2026-12-12",
     "time": "12:00 AM",
+    "name": "Doo - Wop: Lloyd | DAER Nightclub",
+    "venue": "Hard Rock DAER",
+    "city": "Davie",
+    "category": "Nightlife / Party",
+    "cost": "Check source",
+    "url": "https://tixr.com/e/207836",
+    "source": "Hard Rock Nightlife / DAER",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-12",
+    "time": "12:00 AM",
     "name": "Edd - Broken Sound Records | Rooftop Live",
     "venue": "Hard Rock DAER",
     "city": "Davie",
@@ -3310,7 +3324,7 @@
     "venue": "Hard Rock DAER",
     "city": "Davie",
     "category": "Event",
-    "cost": "USD 25",
+    "cost": "USD 0",
     "url": "https://tixr.com/e/207851",
     "source": "Hard Rock Nightlife / DAER",
     "age": "",
@@ -3324,7 +3338,7 @@
     "venue": "Hard Rock DAER",
     "city": "Davie",
     "category": "Event",
-    "cost": "USD 35",
+    "cost": "USD 40",
     "url": "https://tixr.com/e/213703",
     "source": "Hard Rock Nightlife / DAER",
     "age": "",
@@ -3346,6 +3360,20 @@
     "new": false
   },
   {
+    "date": "2026-12-18",
+    "time": "12:00 AM",
+    "name": "Yung Miami | DAER Nightclub",
+    "venue": "Hard Rock DAER",
+    "city": "Davie",
+    "category": "Nightlife / Party",
+    "cost": "USD 30",
+    "url": "https://tixr.com/e/207837",
+    "source": "Hard Rock Nightlife / DAER",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
     "date": "2026-12-19",
     "time": "12:00 AM",
     "name": "Steve Aoki | DAER Nightclub",
@@ -3357,7 +3385,7 @@
     "source": "Hard Rock Nightlife / DAER",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-24",
