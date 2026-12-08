@@ -3346,6 +3346,20 @@
     "new": false
   },
   {
+    "date": "2026-12-19",
+    "time": "12:00 AM",
+    "name": "Steve Aoki | DAER Nightclub",
+    "venue": "Hard Rock DAER",
+    "city": "Davie",
+    "category": "Nightlife / Party",
+    "cost": "USD 40",
+    "url": "https://tixr.com/e/207838",
+    "source": "Hard Rock Nightlife / DAER",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
     "date": "2026-12-24",
     "time": "12:00 AM",
     "name": "Zehavi | DAER Nightclub",
@@ -3366,7 +3380,7 @@
     "venue": "Hard Rock DAER",
     "city": "Davie",
     "category": "Event",
-    "cost": "USD 199.99",
+    "cost": "USD 150",
     "url": "https://tixr.com/e/208224",
     "source": "Hard Rock Nightlife / DAER",
     "age": "",
