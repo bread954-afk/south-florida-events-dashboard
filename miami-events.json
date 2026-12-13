@@ -10329,7 +10329,7 @@
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-13",
@@ -10348,6 +10348,34 @@
   {
     "date": "2026-12-13",
     "time": "6:00 PM",
+    "name": "Cuerda &#038; Clave at The Betsy Piano Bar",
+    "venue": "betsey hotel",
+    "city": "Miami Beach",
+    "category": "Art / Museum",
+    "cost": "USD 0",
+    "url": "https://events.miamibeachfl.gov/event/cuerda-clave-at-the-betsy-piano-bar/2026-12-13/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-13",
+    "time": "6:00 PM",
+    "name": "Miami Beach Holiday Festival of Lights",
+    "venue": "Lummus Park &#8211; 14 Street &#038; Ocean Drive",
+    "city": "Miami Beach",
+    "category": "Festival",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/miami-beach-holiday-festival-of-lights/2026-12-13/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-13",
+    "time": "6:00 PM",
     "name": "The Ocean Drive Promenade Music Series",
     "venue": "Lummus Park &#8211; 14 Street &#038; Ocean Drive",
     "city": "Miami Beach",
@@ -10357,7 +10385,7 @@
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-13",
@@ -10368,6 +10396,20 @@
     "category": "Market",
     "cost": "USD 0",
     "url": "https://events.miamibeachfl.gov/event/lincoln-road-farmers-market/2026-12-13/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": false
+  },
+  {
+    "date": "2026-12-14",
+    "time": "9:00 AM",
+    "name": "Tai Chi for Seniors (UN)",
+    "venue": "UNIDAD &#8211; 7251 Collins Avenue",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/tai-chi-for-seniors-2-2-2/2026-12-14/",
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
