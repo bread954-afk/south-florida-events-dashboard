@@ -3390,6 +3390,20 @@
   {
     "date": "2026-12-19",
     "time": "12:00 AM",
+    "name": "Pinto | DAER Dayclub",
+    "venue": "Hard Rock DAER",
+    "city": "Davie",
+    "category": "Event",
+    "cost": "USD 0",
+    "url": "https://tixr.com/e/207853",
+    "source": "Hard Rock Nightlife / DAER",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-19",
+    "time": "12:00 AM",
     "name": "Steve Aoki | DAER Nightclub",
     "venue": "Hard Rock DAER",
     "city": "Davie",
@@ -3400,6 +3414,20 @@
     "age": "",
     "featured": false,
     "new": false
+  },
+  {
+    "date": "2026-12-20",
+    "time": "12:00 AM",
+    "name": "Sunkiss Sunday | DAER Dayclub",
+    "venue": "Hard Rock DAER",
+    "city": "Davie",
+    "category": "Event",
+    "cost": "USD 30",
+    "url": "https://tixr.com/e/207855",
+    "source": "Hard Rock Nightlife / DAER",
+    "age": "",
+    "featured": false,
+    "new": true
   },
   {
     "date": "2026-12-24",
