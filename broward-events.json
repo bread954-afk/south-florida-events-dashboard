@@ -3408,7 +3408,7 @@
     "venue": "Hard Rock DAER",
     "city": "Davie",
     "category": "Nightlife / Party",
-    "cost": "USD 40",
+    "cost": "USD 50",
     "url": "https://tixr.com/e/207838",
     "source": "Hard Rock Nightlife / DAER",
     "age": "",
@@ -3442,6 +3442,20 @@
     "age": "",
     "featured": false,
     "new": false
+  },
+  {
+    "date": "2026-12-26",
+    "time": "12:00 AM",
+    "name": "Alex Sensation | DAER Nightclub",
+    "venue": "Hard Rock DAER",
+    "city": "Davie",
+    "category": "Nightlife / Party",
+    "cost": "USD 30",
+    "url": "https://tixr.com/e/207840",
+    "source": "Hard Rock Nightlife / DAER",
+    "age": "",
+    "featured": false,
+    "new": true
   },
   {
     "date": "2026-12-31",
