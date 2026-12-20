@@ -10992,6 +10992,34 @@
   {
     "date": "2026-12-20",
     "time": "6:00 PM",
+    "name": "Cuerda &#038; Clave at The Betsy Piano Bar",
+    "venue": "betsey hotel",
+    "city": "Miami Beach",
+    "category": "Art / Museum",
+    "cost": "USD 0",
+    "url": "https://events.miamibeachfl.gov/event/cuerda-clave-at-the-betsy-piano-bar/2026-12-20/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-20",
+    "time": "6:00 PM",
+    "name": "Miami Beach Holiday Festival of Lights",
+    "venue": "Lummus Park &#8211; 14 Street &#038; Ocean Drive",
+    "city": "Miami Beach",
+    "category": "Festival",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/miami-beach-holiday-festival-of-lights/2026-12-20/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-20",
+    "time": "6:00 PM",
     "name": "Sacramento Kings vs Miami HEAT",
     "venue": "Kaseya Center",
     "city": "Miami",
@@ -10999,6 +11027,20 @@
     "cost": "Check source",
     "url": "https://www.ticketmaster.com/event/0D00650C8EA23B5D?CAMEFROM=CFC_HEAT_KCCOM&promo_id=kcdotcom&promo_name=on-sale&promo_creative=button&promo_position=event_details",
     "source": "Kaseya Center",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-20",
+    "time": "6:00 PM",
+    "name": "The Ocean Drive Promenade Music Series",
+    "venue": "Lummus Park &#8211; 14 Street &#038; Ocean Drive",
+    "city": "Miami Beach",
+    "category": "Concert / Music",
+    "cost": "USD 0",
+    "url": "https://events.miamibeachfl.gov/event/the-ocean-drive-promenade-music-series/2026-12-20/",
+    "source": "Miami Beach Events",
     "age": "",
     "featured": false,
     "new": true
@@ -11029,6 +11071,20 @@
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
+    "new": false
+  },
+  {
+    "date": "2026-12-21",
+    "time": "10:00 AM",
+    "name": "Tai Chi Ruler for Seniors (UN)",
+    "venue": "UNIDAD &#8211; 7251 Collins Avenue",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/tai-chi-ruler-for-seniors-2-2-2/2026-12-21/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
     "new": true
   },
   {
@@ -11041,6 +11097,20 @@
     "cost": "Check source",
     "url": "https://www.ticketmaster.com/event/0D00650C8D2F38AE?CAMEFROM=CFC_HEAT_KCCOM&promo_id=kcdotcom&promo_name=on-sale&promo_creative=button&promo_position=event_details",
     "source": "Kaseya Center",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-21",
+    "time": "9:00 AM",
+    "name": "Tai Chi for Seniors (UN)",
+    "venue": "UNIDAD &#8211; 7251 Collins Avenue",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/tai-chi-for-seniors-2-2-2/2026-12-21/",
+    "source": "Miami Beach Events",
     "age": "",
     "featured": false,
     "new": true
