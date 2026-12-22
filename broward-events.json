@@ -3469,7 +3469,7 @@
     "source": "Hard Rock Nightlife / DAER",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-31",
@@ -3478,7 +3478,7 @@
     "venue": "Hard Rock DAER",
     "city": "Davie",
     "category": "Event",
-    "cost": "USD 150",
+    "cost": "USD 199",
     "url": "https://tixr.com/e/208224",
     "source": "Hard Rock Nightlife / DAER",
     "age": "",
