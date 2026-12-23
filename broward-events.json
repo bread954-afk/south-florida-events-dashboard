@@ -3444,6 +3444,20 @@
     "new": false
   },
   {
+    "date": "2026-12-25",
+    "time": "12:00 AM",
+    "name": "Christmas Party | Rooftop Live",
+    "venue": "Hard Rock DAER",
+    "city": "Davie",
+    "category": "Nightlife / Party",
+    "cost": "USD 0",
+    "url": "https://tixr.com/e/208280",
+    "source": "Hard Rock Nightlife / DAER",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
     "date": "2026-12-26",
     "time": "12:00 AM",
     "name": "Alex Sensation | DAER Nightclub",
@@ -3456,6 +3470,20 @@
     "age": "",
     "featured": false,
     "new": false
+  },
+  {
+    "date": "2026-12-26",
+    "time": "12:00 AM",
+    "name": "Damaged Goods | DAER Dayclub",
+    "venue": "Hard Rock DAER",
+    "city": "Davie",
+    "category": "Event",
+    "cost": "USD 0",
+    "url": "https://tixr.com/e/207856",
+    "source": "Hard Rock Nightlife / DAER",
+    "age": "",
+    "featured": false,
+    "new": true
   },
   {
     "date": "2026-12-27",
@@ -3540,6 +3568,20 @@
     "age": "",
     "featured": false,
     "new": false
+  },
+  {
+    "date": "2026-12-31",
+    "time": "12:00 AM",
+    "name": "deadmau5 &amp; Wiz Khalifa - New Year&#39;s Eve | DAER South Florida",
+    "venue": "Hard Rock DAER",
+    "city": "Davie",
+    "category": "Event",
+    "cost": "USD 150",
+    "url": "https://tixr.com/e/207892",
+    "source": "Hard Rock Nightlife / DAER",
+    "age": "",
+    "featured": false,
+    "new": true
   },
   {
     "date": "2026-12-31",
