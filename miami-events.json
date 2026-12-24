@@ -11382,6 +11382,62 @@
     "new": true
   },
   {
+    "date": "2026-12-25",
+    "time": "10:00 AM",
+    "name": "Art Class for Seniors (UN) – Fri",
+    "venue": "UNIDAD &#8211; 7251 Collins Avenue",
+    "city": "Miami Beach",
+    "category": "Art / Museum",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/art-class-for-seniors-fri-2/2026-12-25/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-25",
+    "time": "8:00 AM",
+    "name": "Christmas Day",
+    "venue": "Miami Beach Events",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/christmas-day/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-25",
+    "time": "9:15 AM",
+    "name": "Dance Fusion for Seniors (UN) &#8211; Fri",
+    "venue": "UNIDAD &#8211; 7251 Collins Avenue",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "Check source",
+    "url": "https://events.miamibeachfl.gov/event/dance-fusion-for-seniors-un-fri/2026-12-25/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-26",
+    "time": "7:00 PM",
+    "name": "Live On Lincoln Road: Rey Rodriguez Band",
+    "venue": "Euclid Oval",
+    "city": "Miami Beach",
+    "category": "Community / Event",
+    "cost": "USD 0",
+    "url": "https://events.miamibeachfl.gov/event/live-on-lincoln-road-rey-rodriguez-band/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
     "date": "2026-12-26",
     "time": "8:00 PM",
     "name": "Bebeshito",
@@ -11391,6 +11447,20 @@
     "cost": "Check source",
     "url": "https://www.ticketmaster.com/event/0D0065707093193E?CAMEFROM=CFC_601BISCAYNE_KCCOM&promo_id=kcdotcom&promo_name=bebeshito_2027&promo_creative=button&promo_position=event_details",
     "source": "Kaseya Center",
+    "age": "",
+    "featured": false,
+    "new": false
+  },
+  {
+    "date": "2026-12-27",
+    "time": "12:00 PM",
+    "name": "The Bass Free Community Day",
+    "venue": "The Bass Museum of Art",
+    "city": "Miami Beach",
+    "category": "Art / Museum",
+    "cost": "USD 0",
+    "url": "https://events.miamibeachfl.gov/event/the-bass-free-community-day/2026-12-27/",
+    "source": "Miami Beach Events",
     "age": "",
     "featured": false,
     "new": true
@@ -11407,6 +11477,20 @@
     "source": "Kaseya Center",
     "age": "",
     "featured": false,
+    "new": false
+  },
+  {
+    "date": "2026-12-27",
+    "time": "9:00 AM",
+    "name": "Lincoln Road Farmer&#8217;s Market",
+    "venue": "Lenox Avenue &#038; Lincoln Road",
+    "city": "Miami Beach",
+    "category": "Market",
+    "cost": "USD 0",
+    "url": "https://events.miamibeachfl.gov/event/lincoln-road-farmers-market/2026-12-27/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
     "new": true
   },
   {
@@ -11421,7 +11505,7 @@
     "source": "Kaseya Center",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-31",
