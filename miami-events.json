@@ -11407,7 +11407,7 @@
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-25",
@@ -11435,7 +11435,7 @@
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-26",
@@ -11463,6 +11463,20 @@
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
+    "new": false
+  },
+  {
+    "date": "2026-12-27",
+    "time": "5:00 PM",
+    "name": "Ocean Drive Music Series Concert",
+    "venue": "1440 Ocean Drive, Miami Beach, FL, 33139",
+    "city": "Miami Beach",
+    "category": "Concert / Music",
+    "cost": "USD 0",
+    "url": "https://events.miamibeachfl.gov/event/ocean-drive-music-series-concert/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
     "new": true
   },
   {
@@ -11481,6 +11495,20 @@
   },
   {
     "date": "2026-12-27",
+    "time": "6:00 PM",
+    "name": "The Ocean Drive Promenade Music Series",
+    "venue": "Lummus Park &#8211; 14 Street &#038; Ocean Drive",
+    "city": "Miami Beach",
+    "category": "Concert / Music",
+    "cost": "USD 0",
+    "url": "https://events.miamibeachfl.gov/event/the-ocean-drive-promenade-music-series/2026-12-27/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-27",
     "time": "9:00 AM",
     "name": "Lincoln Road Farmer&#8217;s Market",
     "venue": "Lenox Avenue &#038; Lincoln Road",
@@ -11491,7 +11519,7 @@
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-29",
