@@ -11477,7 +11477,7 @@
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-27",
@@ -11496,6 +11496,20 @@
   {
     "date": "2026-12-27",
     "time": "6:00 PM",
+    "name": "Cuerda &#038; Clave at The Betsy Piano Bar",
+    "venue": "betsey hotel",
+    "city": "Miami Beach",
+    "category": "Art / Museum",
+    "cost": "USD 0",
+    "url": "https://events.miamibeachfl.gov/event/cuerda-clave-at-the-betsy-piano-bar/2026-12-27/",
+    "source": "Miami Beach Events",
+    "age": "",
+    "featured": false,
+    "new": true
+  },
+  {
+    "date": "2026-12-27",
+    "time": "6:00 PM",
     "name": "The Ocean Drive Promenade Music Series",
     "venue": "Lummus Park &#8211; 14 Street &#038; Ocean Drive",
     "city": "Miami Beach",
@@ -11505,7 +11519,7 @@
     "source": "Miami Beach Events",
     "age": "",
     "featured": false,
-    "new": true
+    "new": false
   },
   {
     "date": "2026-12-27",
