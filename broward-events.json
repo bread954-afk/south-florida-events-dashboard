@@ -3624,5 +3624,19 @@
     "age": "",
     "featured": false,
     "new": false
+  },
+  {
+    "date": "2026-12-31",
+    "time": "9:00 PM",
+    "name": "Special Events",
+    "venue": "Backyard FTL",
+    "city": "Fort Lauderdale",
+    "category": "Nightlife / Party",
+    "cost": "Check source",
+    "url": "https://backyardftl.com/#post-inner",
+    "source": "Backyard FTL",
+    "age": "",
+    "featured": false,
+    "new": true
   }
 ]
